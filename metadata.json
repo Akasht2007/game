@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sharu Bhay Viral Runner",
+  "description": "Jump, dodge, and race through viral obstacles in this trending internet sensation game!",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

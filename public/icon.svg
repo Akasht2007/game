@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D1F"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="120" y1="120" x2="392" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="55%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="176" stroke="#F59E0B" stroke-opacity="0.28" stroke-width="10"/>
+  <!-- Stylized Aviators + Dynamic Dash Crest -->
+  <path d="M116 184 H238 L224 236 C218 256 198 268 176 268 H152 C130 268 116 250 116 228 Z" fill="url(#gold)"/>
+  <path d="M274 184 H396 V228 C396 250 382 268 360 268 H336 C314 268 294 256 288 236 Z" fill="url(#gold)"/>
+  <path d="M236 196 H276" stroke="#FEF3C7" stroke-width="12" stroke-linecap="round"/>
+  <!-- Rooftop Speed Chevron -->
+  <path d="M150 344 L256 292 L362 344 L344 374 L256 330 L168 374 Z" fill="#38BDF8"/>
+</svg>
